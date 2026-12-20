@@ -287,66 +287,6 @@ window.PORTFOLIO = {
     },
   ],
 
-  challenges: [
-    {
-      id: "bus",
-      title: "Real-Time School Bus Tracking",
-      context: "Approximately 100 GPS-equipped school buses needed reliable live location visibility in the parent experience.",
-      approach: [
-        "REST APIs for initial location retrieval",
-        "Cloud Firestore snapshot listeners for real-time updates",
-        "Google Maps visualization",
-        "Stale-location detection",
-        "Application lifecycle handling",
-        "Listener management, cleanup, and reconnection handling",
-      ],
-      why: "Real-time listeners must be carefully scoped to the app lifecycle. Without cleanup and reconnection handling, apps can leak listeners, show stale markers, or miss updates after backgrounding.",
-      caseStudy: "case-studies/bus-tracking.html",
-      note: "Bus tracking does not use WebSockets; live updates rely on Firestore snapshot listeners after an initial REST fetch.",
-    },
-    {
-      id: "offline",
-      title: "Offline Desktop Transactions",
-      context: "The Canteen POS must support wallet transaction workflows during intermittent connectivity.",
-      approach: [
-        "Offline transaction queuing",
-        "Automatic synchronization when connectivity returns",
-        "Unique transaction identifiers",
-        "Backend acknowledgment handling",
-        "Duplicate prevention mechanisms",
-      ],
-      why: "Desktop POS environments cannot assume continuous network access. Queuing, acknowledgments, and unique IDs reduce sync conflicts without requiring inventing guarantees about zero data loss.",
-      caseStudy: "case-studies/canteen-pos.html",
-    },
-    {
-      id: "white-label",
-      title: "Maintaining Multiple Branded Applications",
-      context: "Multiple organizations require differently branded Flutter applications with shared product capabilities.",
-      approach: [
-        "Shared Flutter codebase",
-        "Flutter flavors and build variants",
-        "Different application identifiers",
-        "Branding configurations (names, icons, splash, themes)",
-        "Feature-specific settings",
-      ],
-      why: "A shared architecture with flavors reduces duplicated app code while keeping organization-specific branding and configuration manageable across releases.",
-      caseStudy: "case-studies/white-label.html",
-    },
-    {
-      id: "complexity",
-      title: "Managing Flutter Application Complexity",
-      context: "Large production applications with multiple functional modules require consistent patterns to stay maintainable.",
-      approach: [
-        "BLoC / Cubit state management",
-        "Separation of concerns",
-        "Reusable widgets and shared UI patterns",
-        "Modular development",
-        "Code reviews and merge approvals",
-      ],
-      why: "Consistent architecture and review practices help teams add modules without fragmenting UI patterns or state-management approaches.",
-    },
-  ],
-
   skills: [
     {
       group: "Mobile and Desktop Engineering",
@@ -437,20 +377,12 @@ window.PORTFOLIO = {
   ],
 
   workflow: [
-    "Requirement Gathering",
-    "Documentation",
-    "UI Design and Figma Review",
-    "API Design Collaboration",
-    "API Validation",
-    "Branch Management",
-    "UI Development",
-    "API Integration",
-    "Unit Testing Where Applicable",
-    "AI-Assisted Code Review",
-    "Module Testing",
-    "Bug Fixing and Validation",
-    "Deployment",
-    "Code Commit and Repository Management",
+    "Requirements, documentation, and Figma review",
+    "API design collaboration and validation",
+    "Branching and task breakdown",
+    "UI development and API integration with BLoC and reusable widgets",
+    "Code review, unit testing where applicable, and module testing",
+    "Bug fixing, deployment, and release",
   ],
 
   gallery: [

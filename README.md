@@ -15,7 +15,7 @@ Static HTML, CSS, and vanilla JavaScript. No build step. Hosted on GitHub Pages 
 - `assets/css/portfolio.css` — design system
 - `assets/js/content.js` — centralized professional metadata
 - `assets/js/portfolio.js` — theme, nav, expandables, lightbox, resume resolver
-- `assets/pdf/resume.pdf` — optional local resume (falls back to Google Drive if missing)
+- `assets/pdf/resume.pdf` — resume served by the Resume buttons (Google Drive fallback if missing)
 
 ## Local preview
 
@@ -27,4 +27,4 @@ python3 -m http.server 8080
 
 ## Resume
 
-Place a real PDF at `assets/pdf/resume.pdf`. Until then, Resume CTAs use the Google Drive fallback configured in `assets/js/content.js`.
+Resume buttons serve `assets/pdf/resume.pdf`. If that file is missing, they fall back to the Google Drive link configured in `assets/js/content.js`.

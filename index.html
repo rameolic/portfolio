@@ -12,12 +12,16 @@
   <meta property="og:url" content="https://rameolic.github.io/portfolio/" />
   <meta property="og:title" content="Ramkumar Koppula — Frontend UI Engineering Lead | Senior Flutter Developer" />
   <meta property="og:description" content="Hands-on Flutter engineering lead building production mobile, desktop, and web interfaces. Nearly six years of experience; 60,000+ MAU ecosystem." />
-  <meta property="og:image" content="https://rameolic.github.io/portfolio/assets/img/about-portrait.jpg" />
+  <meta property="og:image" content="https://rameolic.github.io/portfolio/assets/img/og-image.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Portrait of Ramkumar Koppula" />
 
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="Ramkumar Koppula — Frontend UI Engineering Lead" />
   <meta name="twitter:description" content="Senior Flutter Developer and Frontend UI Engineering Lead. Cross-platform production apps, desktop POS, CI/CD, and technical leadership." />
-  <meta name="twitter:image" content="https://rameolic.github.io/portfolio/assets/img/about-portrait.jpg" />
+  <meta name="twitter:image" content="https://rameolic.github.io/portfolio/assets/img/og-image.jpg" />
+  <meta name="twitter:image:alt" content="Portrait of Ramkumar Koppula" />
 
   <link rel="icon" type="image/png" sizes="32x32" href="./assets/img/favicon-32.png" />
   <link rel="apple-touch-icon" href="./assets/img/apple-touch-icon.png" />
@@ -36,6 +40,7 @@
     "name": "Ramkumar Koppula",
     "jobTitle": "Frontend UI Engineering Lead | Senior Flutter Developer",
     "url": "https://rameolic.github.io/portfolio/",
+    "image": "https://rameolic.github.io/portfolio/assets/img/og-image.jpg",
     "email": "mailto:dev.ramkumarkoppula@gmail.com",
     "telephone": "+91-9490167800",
     "address": {
@@ -83,9 +88,10 @@
       <nav aria-label="Primary">
         <ul class="nav-links">
           <li><a href="#experience">Experience</a></li>
+          <li><a href="#leadership">Leadership</a></li>
           <li><a href="#projects">Work</a></li>
           <li><a href="#case-studies">Case Studies</a></li>
-          <li><a href="#leadership">Leadership</a></li>
+          <li><a href="#engineering">Engineering</a></li>
           <li><a href="#skills">Skills</a></li>
           <li><a href="#contact">Contact</a></li>
         </ul>
@@ -100,15 +106,12 @@
   <div class="nav-drawer" id="mobile-nav" data-nav-drawer>
     <a href="#about">About</a>
     <a href="#experience">Experience</a>
+    <a href="#leadership">Leadership</a>
     <a href="#projects">Work</a>
     <a href="#gallery">Gallery</a>
     <a href="#case-studies">Case Studies</a>
-    <a href="#architecture">Architecture</a>
-    <a href="#cicd">CI/CD</a>
-    <a href="#hardware">Hardware</a>
-    <a href="#leadership">Leadership</a>
+    <a href="#engineering">Engineering</a>
     <a href="#skills">Skills</a>
-    <a href="#workflow">Process</a>
     <a href="#contact">Contact</a>
   </div>
 
@@ -176,7 +179,10 @@
         </div>
         <div class="about-grid reveal">
           <figure class="portrait">
-            <img src="./assets/img/about-portrait.jpg" width="682" height="900" alt="Professional portrait of Ramkumar Koppula" />
+            <picture>
+              <source type="image/webp" srcset="./assets/img/about-portrait.webp" />
+              <img src="./assets/img/about-portrait.jpg" width="800" height="800" loading="lazy" decoding="async" alt="Professional portrait of Ramkumar Koppula" />
+            </picture>
           </figure>
           <div class="about-copy">
             <p>
@@ -186,7 +192,7 @@
               In August 2021 I joined Rubrix Analytics as a junior Flutter developer. Over the following years my scope grew from implementing screens to owning application architecture, reusable components, UI consistency, code quality, production delivery, team coordination, and technical decisions. I progressed into a Frontend UI Engineering Lead role while staying deeply involved in implementation.
             </p>
             <p>
-              Independently, I developed three integrated Flutter applications for parents/students, teachers, and management—collectively supporting more than 60,000 monthly active users. From there I expanded into Flutter desktop engineering, hardware integrations, CI/CD pipelines, white-label application architecture, and production web frontend modernization with HTML, CSS, and JavaScript.
+              Independently, I developed the InsightsE ecosystem: three integrated Flutter applications for parents/students, teachers, and school management. From there I expanded into Flutter desktop engineering, hardware integrations, CI/CD pipelines, white-label application architecture, and production web frontend modernization with HTML, CSS, and JavaScript.
             </p>
             <p>
               Today I lead two Flutter developers while remaining active in architecture, debugging, code reviews, and releases. I care about maintainable UI systems, clear ownership, and reliable delivery—not titles for their own sake.
@@ -206,7 +212,7 @@
         <div class="section-head reveal">
           <span class="section-kicker">Experience</span>
           <h2 id="experience-title">Career timeline</h2>
-          <p>Expand each role for responsibilities, achievements, and technologies.</p>
+          <p>Responsibilities, achievements, and technologies for each role.</p>
         </div>
         <div class="timeline">
           <article class="timeline-item open reveal" data-expandable>
@@ -217,7 +223,7 @@
             <div class="timeline-body">
               <p>Joined as a junior Flutter developer and progressed into frontend UI engineering leadership, owning architecture, UI quality, technical decisions, and delivery across mobile, desktop, and web.</p>
               <ul class="checklist">
-                <li>Independently built three integrated Flutter apps serving <strong>60,000+ monthly active users</strong></li>
+                <li>Independently built the three integrated InsightsE Flutter apps for parents/students, teachers, and school management</li>
                 <li>Lead a team of two Flutter developers through task planning, feature allocation, technical guidance, code reviews, and merge approvals</li>
                 <li>Mentor developers through architecture discussions, code walkthroughs, debugging sessions, and design reviews, enabling independent module delivery under technical oversight</li>
                 <li>Standardized BLoC architecture, reusable widgets, development guidelines, and Figma-to-Flutter workflows to improve consistency and simplify maintenance</li>
@@ -233,8 +239,8 @@
               </ul>
             </div>
           </article>
-          <article class="timeline-item reveal" data-expandable>
-            <button type="button" class="timeline-summary" data-expand aria-expanded="false">
+          <article class="timeline-item open reveal" data-expandable>
+            <button type="button" class="timeline-summary" data-expand aria-expanded="true">
               <span class="company">The Thought Factory DMCC</span>
               <span class="meta">Application Developer (Flutter) · Vellore, Tamil Nadu · December 2020 – August 2021</span>
             </button>
@@ -257,7 +263,31 @@
       </div>
     </section>
 
-    <section class="section section-alt" id="projects" aria-labelledby="projects-title">
+    <section class="section section-alt" id="leadership" aria-labelledby="leadership-title">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-kicker">Technical Leadership</span>
+          <h2 id="leadership-title">Leading delivery while staying hands-on</h2>
+        </div>
+        <div class="lead-grid reveal">
+          <div class="lead-panel">
+            <p>I lead two Flutter developers through sprint planning, task allocation, mentoring, architecture discussions, UI quality standards, reusable component practices, code reviews, and merge approvals. Both developers deliver modules independently under my technical review.</p>
+            <p>I continue to own frontend architecture decisions, debugging, and production releases, working closely with backend engineers and stakeholders.</p>
+          </div>
+          <div class="lead-panel">
+            <ul class="checklist">
+              <li>Sprint planning &amp; delivery coordination</li>
+              <li>Technical guidance and reviews</li>
+              <li>Architecture standardization (BLoC)</li>
+              <li>UI consistency &amp; reusable patterns</li>
+              <li>Release oversight with hands-on ownership</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="projects" aria-labelledby="projects-title">
       <div class="container">
         <div class="section-head reveal">
           <span class="section-kicker">Featured Work</span>
@@ -320,8 +350,8 @@
                 </ul>
               </div>
             </div>
-            <p style="margin-top:1rem">The apps share product language, workflows, and backend collaboration patterns so schools operate as one ecosystem rather than three disconnected clients.</p>
-            <div class="btn-group" style="margin-top:1rem">
+            <p class="mt-1">The apps share product language, workflows, and backend collaboration patterns so schools operate as one ecosystem rather than three disconnected clients.</p>
+            <div class="btn-group mt-1">
               <a class="btn btn-secondary" href="https://apps.apple.com/in/app/csms-parent/id1626799014" target="_blank" rel="noopener noreferrer">Parent App Store</a>
               <a class="btn btn-secondary" href="https://apps.apple.com/in/app/insightse-teacher/id1644059119" target="_blank" rel="noopener noreferrer">Teacher App Store</a>
               <a class="btn btn-secondary" href="https://apps.apple.com/us/app/insightse-management/id6457255722" target="_blank" rel="noopener noreferrer">Management App Store</a>
@@ -343,7 +373,7 @@
               <svg class="flow-svg" viewBox="0 0 640 120" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
                 <rect x="8" y="28" width="110" height="64" rx="10" fill="currentColor" opacity="0.12"/>
                 <text x="63" y="66" text-anchor="middle" font-size="13" fill="currentColor">Desktop POS</text>
-                <path d="M122 60 H150" stroke="currentColor" stroke-width="2" marker-end="url(#arr)"/>
+                <path d="M122 60 H150" stroke="currentColor" stroke-width="2"/>
                 <rect x="154" y="28" width="100" height="64" rx="10" fill="currentColor" opacity="0.12"/>
                 <text x="204" y="66" text-anchor="middle" font-size="13" fill="currentColor">NFC/RFID</text>
                 <path d="M258 60 H286" stroke="currentColor" stroke-width="2"/>
@@ -357,7 +387,7 @@
                 <text x="597" y="66" text-anchor="middle" font-size="12" fill="currentColor">ERPNext</text>
               </svg>
             </div>
-            <div class="btn-group" style="margin-top:1rem">
+            <div class="btn-group mt-1">
               <a class="btn btn-primary" href="./case-studies/canteen-pos.html">Read full case study</a>
             </div>
           </article>
@@ -449,7 +479,7 @@
       </div>
     </section>
 
-    <section class="section" id="gallery" aria-labelledby="gallery-title">
+    <section class="section section-alt" id="gallery" aria-labelledby="gallery-title">
       <div class="container">
         <div class="section-head reveal">
           <span class="section-kicker">Screenshots</span>
@@ -460,7 +490,7 @@
       </div>
     </section>
 
-    <section class="section section-alt" id="case-studies" aria-labelledby="case-studies-title">
+    <section class="section" id="case-studies" aria-labelledby="case-studies-title">
       <div class="container">
         <div class="section-head reveal">
           <span class="section-kicker">Engineering Case Studies</span>
@@ -471,75 +501,43 @@
           <a class="case-card" href="./case-studies/canteen-pos.html">
             <h3>Canteen Desktop POS</h3>
             <p>One-month independent delivery: NFC/RFID, thermal printing, offline queue, ERPNext APIs.</p>
+            <p class="case-challenge"><strong>Challenge:</strong> transactions during intermittent connectivity. <strong>Solution:</strong> offline queue with unique IDs and backend acknowledgments to prevent duplicate posts.</p>
             <span class="more">Read case study →</span>
           </a>
           <a class="case-card" href="./case-studies/bus-tracking.html">
             <h3>Real-Time Bus Tracking</h3>
             <p>REST bootstrap, Firestore listeners, Maps, stale detection, lifecycle cleanup.</p>
+            <p class="case-challenge"><strong>Challenge:</strong> live locations for ~100 buses without stale markers. <strong>Solution:</strong> Firestore snapshot listeners scoped to the app lifecycle, with cleanup and reconnection.</p>
             <span class="more">Read case study →</span>
           </a>
           <a class="case-card" href="./case-studies/white-label.html">
             <h3>White-Label Architecture</h3>
             <p>Shared Flutter codebase with flavors, branding, and feature configuration.</p>
+            <p class="case-challenge"><strong>Challenge:</strong> several branded apps without duplicated code. <strong>Solution:</strong> one shared core with flavors, app identifiers, and branding configuration.</p>
             <span class="more">Read case study →</span>
           </a>
           <a class="case-card" href="./case-studies/gitlab-cicd.html">
             <h3>GitLab CI/CD</h3>
-            <p>Android &amp; iOS pipelines from scratch; tag-triggered builds; manual store publishing.</p>
+            <p>Android &amp; iOS pipelines from scratch; tag-triggered builds; release builds ready for manual store submission.</p>
+            <p class="case-challenge"><strong>Challenge:</strong> machine-specific build and signing issues. <strong>Solution:</strong> tag-triggered pipelines that make signing and provisioning explicit and traceable.</p>
             <span class="more">Read case study →</span>
           </a>
         </div>
       </div>
     </section>
 
-    <section class="section" id="challenges" aria-labelledby="challenges-title">
+    <section class="section section-alt" id="engineering" aria-labelledby="engineering-title">
       <div class="container">
         <div class="section-head reveal">
-          <span class="section-kicker">Challenges &amp; Solutions</span>
-          <h2 id="challenges-title">How I approach hard production problems</h2>
+          <span class="section-kicker">Engineering Approach</span>
+          <h2 id="engineering-title">How I build, ship, and integrate Flutter systems</h2>
+          <p>Architecture, release automation, hardware integrations, and the delivery process behind the work above.</p>
         </div>
-        <div class="challenge-list">
-          <article class="challenge reveal" data-expandable>
-            <button type="button" data-expand aria-expanded="false">1. Real-Time School Bus Tracking (~100 buses)</button>
-            <div class="challenge-panel">
-              <p>REST for initial locations; Cloud Firestore snapshot listeners for live updates; Google Maps for visualization; stale-location detection; lifecycle-aware listener cleanup and reconnection. Listener scope matters—without it, apps leak work and show stale UI after backgrounding.</p>
-              <p><a href="./case-studies/bus-tracking.html">Full case study</a></p>
-            </div>
-          </article>
-          <article class="challenge reveal" data-expandable>
-            <button type="button" data-expand aria-expanded="false">2. Offline desktop transaction workflows</button>
-            <div class="challenge-panel">
-              <p>When connectivity drops, transactions continue through an offline queue, then sync when the network returns. Unique identifiers and backend acknowledgments help prevent duplicate posts during recovery.</p>
-              <p><a href="./case-studies/canteen-pos.html">Canteen case study</a></p>
-            </div>
-          </article>
-          <article class="challenge reveal" data-expandable>
-            <button type="button" data-expand aria-expanded="false">3. Maintaining multiple branded applications</button>
-            <div class="challenge-panel">
-              <p>Shared codebase + Flutter flavors/build variants + branding and feature configuration keep multi-organization delivery maintainable.</p>
-              <p><a href="./case-studies/white-label.html">White-label case study</a></p>
-            </div>
-          </article>
-          <article class="challenge reveal" data-expandable>
-            <button type="button" data-expand aria-expanded="false">4. Managing Flutter application complexity</button>
-            <div class="challenge-panel">
-              <p>BLoC/Cubit state management, separation of concerns, reusable widgets, consistent UI patterns, modular delivery, and structured code review keep large Flutter codebases maintainable as teams grow.</p>
-            </div>
-          </article>
-        </div>
-      </div>
-    </section>
 
-    <section class="section section-alt" id="architecture" aria-labelledby="architecture-title">
-      <div class="container">
-        <div class="section-head reveal">
-          <span class="section-kicker">Technical Architecture</span>
-          <h2 id="architecture-title">How I structure Flutter systems</h2>
-          <p>Patterns I apply across production Flutter systems for clarity, reuse, and reliable delivery.</p>
-        </div>
-        <div class="reveal">
-          <p>I separate UI from business logic, standardize state management with BLoC/Cubit, apply Clean Architecture and MVVM concepts where they clarify ownership, and keep reusable UI patterns consistent across modules. API integration, real-time data handling, error surfaces, and lifecycle awareness are treated as first-class concerns—not afterthoughts.</p>
-          <div class="arch-diagram" role="img" aria-label="Layered architecture diagram: Presentation, Domain, and Data">
+        <div class="eng-block reveal" id="architecture">
+          <h3>Architecture</h3>
+          <p>I separate UI from business logic, standardize state management with BLoC/Cubit, apply Clean Architecture and MVVM concepts where they clarify ownership, and keep reusable UI patterns consistent across modules. API integration, real-time data handling, error surfaces, and lifecycle awareness are treated as first-class concerns—not afterthoughts. As apps and teams grow, separation of concerns, modular delivery, and structured code reviews keep large Flutter codebases maintainable.</p>
+          <div class="arch-diagram" role="img" aria-label="Layered architecture diagram: Presentation, State, Domain, Data, Realtime, and Platform">
             <div class="arch-row">
               <div class="arch-node">Presentation<span>Screens, widgets, navigation</span></div>
               <div class="arch-node">State<span>BLoC / Cubit</span></div>
@@ -547,23 +545,15 @@
             </div>
             <div class="arch-row">
               <div class="arch-node">Data<span>Repositories &amp; API clients</span></div>
-              <div class="arch-node">Realtime<span>Firestore listeners / sockets where used</span></div>
+              <div class="arch-node">Realtime<span>Firestore snapshot listeners</span></div>
               <div class="arch-node">Platform<span>Maps, NFC, print, camera</span></div>
             </div>
           </div>
         </div>
-      </div>
-    </section>
 
-    <section class="section" id="cicd" aria-labelledby="cicd-title">
-      <div class="container">
-        <div class="section-head reveal">
-          <span class="section-kicker">CI/CD &amp; Releases</span>
-          <h2 id="cicd-title">GitLab pipelines for Android and iOS</h2>
-          <p>Release automation I built from scratch for Flutter mobile delivery.</p>
-        </div>
-        <div class="reveal">
-          <p>Tag-triggered pipelines install dependencies, produce Android APK/AAB and iOS IPA artifacts, and run signing/provisioning workflows. Play Store and App Store uploads are completed as a separate release step after artifacts are ready.</p>
+        <div class="eng-block reveal" id="cicd">
+          <h3>CI/CD &amp; releases</h3>
+          <p>I built GitLab pipelines for Android and iOS from scratch. Tag-triggered pipelines install dependencies, produce Android APK/AAB and iOS IPA artifacts, and run signing/provisioning workflows. Play Store and App Store uploads are completed as a separate release step after artifacts are ready.</p>
           <div class="pipeline" role="list" aria-label="CI/CD pipeline stages">
             <div class="pipeline-step" role="listitem">Tag trigger<small>Versioned release intent</small></div>
             <div class="pipeline-step" role="listitem">Dependencies<small>Flutter &amp; platform setup</small></div>
@@ -572,53 +562,36 @@
             <div class="pipeline-step" role="listitem">Signing<small>Provisioning workflows</small></div>
             <div class="pipeline-step" role="listitem">Artifacts<small>Ready for store upload</small></div>
           </div>
-          <p style="margin-top:1rem"><a class="btn btn-secondary" href="./case-studies/gitlab-cicd.html">CI/CD case study</a></p>
+          <p class="mt-1"><a class="btn btn-secondary" href="./case-studies/gitlab-cicd.html">CI/CD case study</a></p>
+        </div>
+
+        <div class="eng-block reveal" id="hardware">
+          <h3>Hardware &amp; platform integrations</h3>
+          <dl class="hw-list">
+            <div><dt>NFC/RFID</dt><dd>Canteen desktop POS identification and payment-related workflows.</dd></div>
+            <div><dt>Thermal printers</dt><dd>Receipt generation for Canteen POS transactions.</dd></div>
+            <div><dt>GPS &amp; location</dt><dd>School bus tracking and field merchandising geolocation.</dd></div>
+            <div><dt>Google Maps</dt><dd>Live bus location visualization.</dd></div>
+            <div><dt>Camera &amp; filesystem</dt><dd>Rhapsody store capture and offline-capable sync.</dd></div>
+            <div><dt>FCM, Android, iOS, Desktop</dt><dd>Push notifications and production Flutter targets across mobile and desktop.</dd></div>
+          </dl>
+        </div>
+
+        <div class="eng-block reveal" id="workflow">
+          <h3>Delivery process</h3>
+          <ol class="workflow">
+            <li class="workflow-step">Requirements, documentation, and Figma review</li>
+            <li class="workflow-step">API design collaboration and validation</li>
+            <li class="workflow-step">Branching and task breakdown</li>
+            <li class="workflow-step">UI development and API integration with BLoC and reusable widgets</li>
+            <li class="workflow-step">Code review, unit testing where applicable, and module testing</li>
+            <li class="workflow-step">Bug fixing, deployment, and release</li>
+          </ol>
         </div>
       </div>
     </section>
 
-    <section class="section section-alt" id="hardware" aria-labelledby="hardware-title">
-      <div class="container">
-        <div class="section-head reveal">
-          <span class="section-kicker">Integrations</span>
-          <h2 id="hardware-title">Hardware and platform integrations</h2>
-        </div>
-        <div class="hardware-grid reveal">
-          <article class="hardware-card"><h3>NFC/RFID</h3><p>Canteen desktop POS identification and payment-related workflows.</p></article>
-          <article class="hardware-card"><h3>Thermal printers</h3><p>Receipt generation for Canteen POS transactions.</p></article>
-          <article class="hardware-card"><h3>GPS &amp; location</h3><p>School bus tracking and field merchandising geolocation.</p></article>
-          <article class="hardware-card"><h3>Google Maps</h3><p>Live bus location visualization.</p></article>
-          <article class="hardware-card"><h3>Camera &amp; filesystem</h3><p>Rhapsody store capture and offline-capable sync.</p></article>
-          <article class="hardware-card"><h3>FCM, Android, iOS, Desktop</h3><p>Push notifications and production Flutter targets across mobile and desktop.</p></article>
-        </div>
-      </div>
-    </section>
-
-    <section class="section" id="leadership" aria-labelledby="leadership-title">
-      <div class="container">
-        <div class="section-head reveal">
-          <span class="section-kicker">Technical Leadership</span>
-          <h2 id="leadership-title">Leading delivery while staying hands-on</h2>
-        </div>
-        <div class="lead-grid reveal">
-          <div class="lead-panel">
-            <p>I lead two Flutter developers through sprint planning, task allocation, mentoring, architecture discussions, UI quality standards, reusable component practices, code reviews, and merge approvals. Both developers deliver modules independently under my technical review.</p>
-            <p>I continue to own frontend architecture decisions, debugging, and production releases, working closely with backend engineers and stakeholders.</p>
-          </div>
-          <div class="lead-panel">
-            <ul class="checklist">
-              <li>Sprint planning &amp; delivery coordination</li>
-              <li>Technical guidance and reviews</li>
-              <li>Architecture standardization (BLoC)</li>
-              <li>UI consistency &amp; reusable patterns</li>
-              <li>Release oversight with hands-on ownership</li>
-            </ul>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section class="section section-alt" id="skills" aria-labelledby="skills-title">
+    <section class="section" id="skills" aria-labelledby="skills-title">
       <div class="container">
         <div class="section-head reveal">
           <span class="section-kicker">Skills</span>
@@ -635,32 +608,6 @@
           <article class="skill-group"><h3>Tools, Design &amp; Documentation <span class="level-chip">Core</span></h3><ul class="tag-list"><li class="tag">Android Studio</li><li class="tag">Xcode</li><li class="tag">VS Code</li><li class="tag">Figma</li><li class="tag">Figma-to-Flutter</li><li class="tag">Technical Documentation</li></ul></article>
           <article class="skill-group familiar"><h3>Additional familiarity <span class="level-chip">Familiar</span></h3><ul class="tag-list"><li class="tag">Provider</li><li class="tag">Riverpod</li><li class="tag">GetX</li><li class="tag">SQLite</li><li class="tag">Hive</li><li class="tag">MySQL</li><li class="tag">Unit / Widget / Integration Testing</li></ul></article>
         </div>
-      </div>
-    </section>
-
-    <section class="section" id="workflow" aria-labelledby="workflow-title">
-      <div class="container">
-        <div class="section-head reveal">
-          <span class="section-kicker">Development Process</span>
-          <h2 id="workflow-title">How features move from requirement to release</h2>
-          <p>A repeatable path from requirements to release, with unit testing applied where it adds the most confidence.</p>
-        </div>
-        <ol class="workflow reveal">
-          <li class="workflow-step">Requirement Gathering</li>
-          <li class="workflow-step">Documentation</li>
-          <li class="workflow-step">UI Design and Figma Review</li>
-          <li class="workflow-step">API Design Collaboration</li>
-          <li class="workflow-step">API Validation</li>
-          <li class="workflow-step">Branch Management</li>
-          <li class="workflow-step">UI Development</li>
-          <li class="workflow-step">API Integration</li>
-          <li class="workflow-step">Unit Testing Where Applicable</li>
-          <li class="workflow-step">AI-Assisted Code Review</li>
-          <li class="workflow-step">Module Testing</li>
-          <li class="workflow-step">Bug Fixing and Validation</li>
-          <li class="workflow-step">Deployment</li>
-          <li class="workflow-step">Code Commit and Repository Management</li>
-        </ol>
       </div>
     </section>
 
@@ -682,6 +629,10 @@
           <div class="contact-card">
             <h3>LinkedIn</h3>
             <a href="https://linkedin.com/in/rameolic" target="_blank" rel="noopener noreferrer">linkedin.com/in/rameolic</a>
+          </div>
+          <div class="contact-card">
+            <h3>GitHub</h3>
+            <a href="https://github.com/rameolic" target="_blank" rel="noopener noreferrer">github.com/rameolic</a>
           </div>
           <div class="contact-card">
             <h3>Location</h3>

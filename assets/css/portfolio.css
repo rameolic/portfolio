@@ -578,6 +578,10 @@ a:hover {
   background: var(--bg-muted);
 }
 
+.portrait picture {
+  display: block;
+}
+
 .portrait img {
   width: 100%;
   aspect-ratio: 3 / 4;
@@ -869,44 +873,58 @@ a:hover {
   font-size: 0.9rem;
 }
 
-/* Challenges */
-.challenge-list {
-  display: grid;
-  gap: 1rem;
+.case-card .case-challenge {
+  margin-top: 0.65rem;
+  font-size: 0.88rem;
 }
 
-.challenge {
-  border: 1px solid var(--border);
-  border-radius: var(--radius);
-  background: var(--bg-elevated);
-  overflow: hidden;
+.case-card .case-challenge strong {
+  color: var(--text);
 }
 
-.challenge > button {
-  width: 100%;
-  text-align: left;
-  border: 0;
-  background: transparent;
-  color: inherit;
-  font: inherit;
-  font-weight: 700;
-  padding: 1.1rem 1.25rem;
-  cursor: pointer;
-}
-
-.challenge > button:hover {
-  background: var(--accent-soft);
-}
-
-.challenge-panel {
-  display: none;
-  padding: 0 1.25rem 1.25rem;
+/* Engineering approach */
+.eng-block + .eng-block {
+  margin-top: 2.75rem;
+  padding-top: 2.25rem;
   border-top: 1px solid var(--border);
 }
 
-.challenge.open .challenge-panel {
-  display: block;
-  padding-top: 1rem;
+.eng-block > h3 {
+  margin: 0 0 0.75rem;
+  font-size: 1.25rem;
+}
+
+.mt-1 {
+  margin-top: 1rem;
+}
+
+.hw-list {
+  display: grid;
+  gap: 0.75rem;
+  margin: 1rem 0 0;
+}
+
+@media (min-width: 800px) {
+  .hw-list {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+.hw-list > div {
+  background: var(--bg-elevated);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  padding: 0.85rem 1rem;
+}
+
+.hw-list dt {
+  font-weight: 700;
+}
+
+.hw-list dd {
+  margin: 0.25rem 0 0;
+  color: var(--text-muted);
+  font-size: 0.92rem;
 }
 
 /* Architecture diagram */
@@ -975,22 +993,19 @@ a:hover {
   color: var(--text-muted);
 }
 
-/* Hardware / skills */
-.skill-groups,
-.hardware-grid {
+/* Skills */
+.skill-groups {
   display: grid;
   gap: 1rem;
 }
 
 @media (min-width: 800px) {
-  .skill-groups,
-  .hardware-grid {
+  .skill-groups {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 }
 
-.skill-group,
-.hardware-card {
+.skill-group {
   background: var(--bg-elevated);
   border: 1px solid var(--border);
   border-radius: var(--radius);
@@ -1002,8 +1017,7 @@ a:hover {
   opacity: 0.95;
 }
 
-.skill-group h3,
-.hardware-card h3 {
+.skill-group h3 {
   margin: 0 0 0.75rem;
   font-size: 1.05rem;
 }
@@ -1389,7 +1403,6 @@ body {
 .icon-btn:focus-visible,
 .menu-toggle:focus-visible,
 .timeline-summary:focus-visible,
-.challenge > button:focus-visible,
 .gallery-item:focus-visible,
 .case-card:focus-visible {
   outline: 2px solid var(--accent);

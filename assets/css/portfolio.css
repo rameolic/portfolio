@@ -703,6 +703,7 @@ a:hover {
   border-radius: var(--radius);
   padding: clamp(1.25rem, 3vw, 1.75rem);
   box-shadow: var(--shadow);
+  min-width: 0;
 }
 
 .project-card.flagship {

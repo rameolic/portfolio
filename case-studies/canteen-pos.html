@@ -20,9 +20,10 @@
   <meta name="twitter:description" content="Flutter desktop POS delivered in one month with hardware integrations and offline sync." />
   <meta name="twitter:image" content="https://rameolic.github.io/portfolio/assets/img/og-image.jpg" />
   <meta name="twitter:image:alt" content="Portrait of Ramkumar Koppula" />
-  <link rel="icon" type="image/png" sizes="32x32" href="../assets/img/favicon-32.png" />
+  <link rel="icon" href="data:," />
   <meta name="theme-color" content="#fafafa" media="(prefers-color-scheme: light)" />
   <meta name="theme-color" content="#0a0a0a" media="(prefers-color-scheme: dark)" />
+  <link rel="preload" href="../assets/fonts/geist-latin-var.woff2" as="font" type="font/woff2" crossorigin />
   <link rel="stylesheet" href="../assets/css/portfolio.css" />
   <script src="../assets/js/content.js" defer></script>
   <script src="../assets/js/portfolio.js" defer></script>
@@ -108,7 +109,7 @@
         </p>
 
         <h2 id="architecture">System integration diagram</h2>
-        <div class="cs-diagram-wrap">
+        <div class="cs-diagram-wrap reveal">
           <svg class="svg-diagram" viewBox="0 0 720 220" role="img" aria-labelledby="canteen-arch-title">
             <title id="canteen-arch-title">Flutter desktop POS connected to NFC/RFID, thermal printer, offline queue, and ERPNext APIs</title>
             <rect class="box-accent" x="260" y="16" width="200" height="48" rx="10"/>
@@ -139,7 +140,7 @@
           <li>Backend acknowledgments confirm successful sync.</li>
           <li>Unique transaction identifiers support duplicate prevention.</li>
         </ol>
-        <div class="cs-diagram-wrap">
+        <div class="cs-diagram-wrap reveal">
           <svg class="svg-diagram" viewBox="0 0 720 100" role="img" aria-labelledby="canteen-life-title">
             <title id="canteen-life-title">Offline transaction lifecycle from initiate to acknowledgment</title>
             <rect class="box" x="8" y="28" width="100" height="44" rx="8"/><text x="58" y="55" text-anchor="middle">Initiate</text>
@@ -162,7 +163,7 @@
         </p>
 
         <h2 id="outcomes">Verified outcomes</h2>
-        <div class="callout">
+        <div class="callout reveal">
           Independently delivered a production Flutter desktop POS with NFC/RFID scanning, thermal printing, and offline transaction synchronization in one month.
         </div>
 

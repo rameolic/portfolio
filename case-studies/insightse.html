@@ -20,9 +20,10 @@
   <meta name="twitter:description" content="Three integrated Flutter apps for schools; 60,000+ monthly active users." />
   <meta name="twitter:image" content="https://rameolic.github.io/portfolio/assets/img/insightse.png" />
   <meta name="twitter:image:alt" content="InsightsE parent application interface" />
-  <link rel="icon" type="image/png" sizes="32x32" href="../assets/img/favicon-32.png" />
+  <link rel="icon" href="data:," />
   <meta name="theme-color" content="#fafafa" media="(prefers-color-scheme: light)" />
   <meta name="theme-color" content="#0a0a0a" media="(prefers-color-scheme: dark)" />
+  <link rel="preload" href="../assets/fonts/geist-latin-var.woff2" as="font" type="font/woff2" crossorigin />
   <link rel="stylesheet" href="../assets/css/portfolio.css" />
   <script src="../assets/js/content.js" defer></script>
   <script src="../assets/js/portfolio.js" defer></script>
@@ -94,7 +95,7 @@
 
         <h2 id="features">Feature areas</h2>
         <div class="area-grid">
-          <div class="area-panel">
+          <div class="area-panel reveal">
             <h3>Parent / Student</h3>
             <ul class="checklist">
               <li>Attendance, homework, examinations</li>
@@ -103,7 +104,7 @@
               <li>School bus tracking, gallery, updates</li>
             </ul>
           </div>
-          <div class="area-panel">
+          <div class="area-panel reveal">
             <h3>Teacher</h3>
             <ul class="checklist">
               <li>Attendance marking and homework management</li>
@@ -111,7 +112,7 @@
               <li>Messaging, academic reporting, classroom ops</li>
             </ul>
           </div>
-          <div class="area-panel">
+          <div class="area-panel reveal">
             <h3>Management</h3>
             <ul class="checklist">
               <li>Administration and operational information</li>
@@ -123,7 +124,7 @@
 
         <h2 id="screens">Screenshots</h2>
         <div class="shot-strip">
-          <figure>
+          <figure class="reveal">
             <button type="button" class="shot-btn" data-lightbox="../assets/img/insightse.png" data-alt="InsightsE parent application interface" data-caption="Parent / student application" aria-label="Enlarge: Parent / student application">
               <picture>
                 <source type="image/webp" srcset="../assets/img/insightse-480.webp 480w, ../assets/img/insightse.webp 1400w" sizes="(min-width: 720px) 330px, 80vw" />
@@ -132,7 +133,7 @@
             </button>
             <figcaption>Parent / student application</figcaption>
           </figure>
-          <figure>
+          <figure class="reveal">
             <button type="button" class="shot-btn" data-lightbox="../assets/img/teacher.png" data-alt="InsightsE teacher application interface" data-caption="Teacher application" aria-label="Enlarge: Teacher application">
               <picture>
                 <source type="image/webp" srcset="../assets/img/teacher-480.webp 480w, ../assets/img/teacher.webp 1400w" sizes="(min-width: 720px) 330px, 80vw" />
@@ -141,7 +142,7 @@
             </button>
             <figcaption>Teacher application</figcaption>
           </figure>
-          <figure>
+          <figure class="reveal">
             <button type="button" class="shot-btn" data-lightbox="../assets/img/management.png" data-alt="InsightsE management application interface" data-caption="Management application" aria-label="Enlarge: Management application">
               <picture>
                 <source type="image/webp" srcset="../assets/img/management-480.webp 480w, ../assets/img/management.webp 1400w" sizes="(min-width: 720px) 330px, 80vw" />

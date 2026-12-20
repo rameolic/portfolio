@@ -20,9 +20,10 @@
   <meta name="twitter:description" content="Live bus tracking with Firestore listeners, Maps, and lifecycle cleanup." />
   <meta name="twitter:image" content="https://rameolic.github.io/portfolio/assets/img/insightse.png" />
   <meta name="twitter:image:alt" content="InsightsE parent application interface" />
-  <link rel="icon" type="image/png" sizes="32x32" href="../assets/img/favicon-32.png" />
+  <link rel="icon" href="data:," />
   <meta name="theme-color" content="#fafafa" media="(prefers-color-scheme: light)" />
   <meta name="theme-color" content="#0a0a0a" media="(prefers-color-scheme: dark)" />
+  <link rel="preload" href="../assets/fonts/geist-latin-var.woff2" as="font" type="font/woff2" crossorigin />
   <link rel="stylesheet" href="../assets/css/portfolio.css" />
   <script src="../assets/js/content.js" defer></script>
   <script src="../assets/js/portfolio.js" defer></script>
@@ -96,7 +97,7 @@
         </p>
 
         <h2 id="architecture">Data flow diagram</h2>
-        <div class="cs-diagram-wrap">
+        <div class="cs-diagram-wrap reveal">
           <svg class="svg-diagram" viewBox="0 0 720 160" role="img" aria-labelledby="bus-flow-title">
             <title id="bus-flow-title">REST bootstrap flows into Firestore listeners, Google Maps, stale detection, and lifecycle cleanup</title>
             <rect class="box" x="20" y="56" width="120" height="48" rx="8"/><text x="80" y="86" text-anchor="middle">REST bootstrap</text>

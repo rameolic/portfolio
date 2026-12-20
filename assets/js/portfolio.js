@@ -177,7 +177,11 @@
     });
     var nodes = $all(".reveal");
     if (!nodes.length) return;
-    if (reduceMotion || !("IntersectionObserver" in window)) {
+    var hasScrollTimeline =
+      window.CSS &&
+      typeof window.CSS.supports === "function" &&
+      window.CSS.supports("animation-timeline: view()");
+    if (reduceMotion || hasScrollTimeline || !("IntersectionObserver" in window)) {
       nodes.forEach(function (n) {
         n.classList.add("visible");
       });

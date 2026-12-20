@@ -24,12 +24,13 @@
   <meta name="twitter:image" content="https://rameolic.github.io/portfolio/assets/img/og-image.jpg" />
   <meta name="twitter:image:alt" content="Portrait of Ramkumar Koppula" />
 
-  <link rel="icon" type="image/png" sizes="32x32" href="./assets/img/favicon-32.png" />
+  <link rel="icon" href="data:," />
   <link rel="apple-touch-icon" href="./assets/img/apple-touch-icon.png" />
   <link rel="manifest" href="./manifest.json" />
   <meta name="theme-color" content="#fafafa" media="(prefers-color-scheme: light)" />
   <meta name="theme-color" content="#0a0a0a" media="(prefers-color-scheme: dark)" />
 
+  <link rel="preload" href="./assets/fonts/geist-latin-var.woff2" as="font" type="font/woff2" crossorigin />
   <link rel="stylesheet" href="./assets/css/portfolio.css" />
 
   <script type="application/ld+json">
@@ -183,11 +184,12 @@
         </div>
         <div class="timeline">
           <article class="timeline-item open reveal" data-expandable>
-            <button type="button" class="timeline-summary" data-expand aria-expanded="true">
+            <button type="button" class="timeline-summary" data-expand aria-expanded="true" aria-controls="exp-rubrix">
               <span class="company">Rubrix Analytics Private Limited</span>
               <span class="meta">Frontend UI Engineering Lead / Flutter Developer · Kochi, Kerala · August 2021 – Present</span>
             </button>
-            <div class="timeline-body">
+            <div class="timeline-body" id="exp-rubrix">
+              <div class="timeline-inner">
               <p>Joined as a junior Flutter developer and progressed into frontend UI engineering leadership, owning architecture, UI quality, technical decisions, and delivery across mobile, desktop, and web.</p>
               <ul class="checklist">
                 <li>Independently built the three integrated InsightsE Flutter apps for parents/students, teachers, and school management</li>
@@ -203,14 +205,16 @@
               <ul class="tag-list" aria-label="Technologies">
                 <li class="tag">Flutter</li><li class="tag">Dart</li><li class="tag">BLoC/Cubit</li><li class="tag">Firebase</li><li class="tag">REST</li><li class="tag">WebSockets</li><li class="tag">Google Maps</li><li class="tag">GitLab CI/CD</li><li class="tag">HTML/CSS/JS</li>
               </ul>
+              </div>
             </div>
           </article>
           <article class="timeline-item open reveal" data-expandable>
-            <button type="button" class="timeline-summary" data-expand aria-expanded="true">
+            <button type="button" class="timeline-summary" data-expand aria-expanded="true" aria-controls="exp-ttf">
               <span class="company">The Thought Factory DMCC</span>
               <span class="meta">Application Developer (Flutter) · Vellore, Tamil Nadu · December 2020 – August 2021</span>
             </button>
-            <div class="timeline-body">
+            <div class="timeline-body" id="exp-ttf">
+              <div class="timeline-inner">
               <p>Built Rhapsody Merchandising and Halo CRM from scratch using Flutter and Dart, taking ownership of mobile UI implementation, feature development, and field-facing workflows.</p>
               <ul class="checklist">
                 <li>Built responsive cross-platform interfaces from client wireframes for Android and iOS, integrating REST APIs for business workflows</li>
@@ -223,6 +227,7 @@
               <ul class="tag-list" aria-label="Technologies">
                 <li class="tag">Flutter</li><li class="tag">Dart</li><li class="tag">REST APIs</li><li class="tag">Device APIs</li>
               </ul>
+              </div>
             </div>
           </article>
         </div>

@@ -20,9 +20,10 @@
   <meta name="twitter:description" content="Flavors, branding, and feature configuration for multi-organization Flutter apps." />
   <meta name="twitter:image" content="https://rameolic.github.io/portfolio/assets/img/og-image.jpg" />
   <meta name="twitter:image:alt" content="Portrait of Ramkumar Koppula" />
-  <link rel="icon" type="image/png" sizes="32x32" href="../assets/img/favicon-32.png" />
+  <link rel="icon" href="data:," />
   <meta name="theme-color" content="#fafafa" media="(prefers-color-scheme: light)" />
   <meta name="theme-color" content="#0a0a0a" media="(prefers-color-scheme: dark)" />
+  <link rel="preload" href="../assets/fonts/geist-latin-var.woff2" as="font" type="font/woff2" crossorigin />
   <link rel="stylesheet" href="../assets/css/portfolio.css" />
   <script src="../assets/js/content.js" defer></script>
   <script src="../assets/js/portfolio.js" defer></script>
@@ -95,7 +96,7 @@
         </p>
 
         <h2 id="architecture">Shared core to branded builds</h2>
-        <div class="cs-diagram-wrap">
+        <div class="cs-diagram-wrap reveal">
           <svg class="svg-diagram" viewBox="0 0 720 200" role="img" aria-labelledby="wl-title">
             <title id="wl-title">Shared Flutter core branching into organization-specific flavors</title>
             <rect class="box-accent" x="240" y="16" width="240" height="48" rx="10"/>

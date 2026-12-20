@@ -281,6 +281,7 @@
   function initContactForm() {
     var form = $("[data-contact-form]");
     if (!form) return;
+    var btn = $("[data-contact-submit]", form);
     var status = $("[data-contact-status]", form);
     if (!status) return;
 
@@ -291,8 +292,10 @@
     }
 
     form.addEventListener("submit", function () {
+      if (btn) btn.disabled = true;
       status.className = "form-status";
-      status.textContent = "Sending...";
+      status.textContent =
+        "Sending\u2026 This uses a free mail service, so it may take a few seconds. Please keep this tab open.";
     });
   }
 

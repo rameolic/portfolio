@@ -403,6 +403,7 @@ window.PORTFOLIO = {
     },
     {
       src: "rms",
+      width: 1200,
       alt: "Rhapsody Merchandising field app screens",
       caption: "Rhapsody Merchandising — field reporting",
     },

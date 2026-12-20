@@ -278,6 +278,59 @@
     });
   }
 
+  function initContactForm() {
+    var form = $("[data-contact-form]");
+    if (!form || !window.fetch) return;
+    var btn = $("[data-contact-submit]", form);
+    var status = $("[data-contact-status]", form);
+    var endpoint = form
+      .getAttribute("action")
+      .replace("formsubmit.co/", "formsubmit.co/ajax/");
+
+    form.addEventListener("submit", function (e) {
+      e.preventDefault();
+      if (btn) btn.disabled = true;
+      if (status) {
+        status.className = "form-status";
+        status.textContent = "Sending...";
+      }
+      var data = new FormData(form);
+      var payload = {};
+      data.forEach(function (val, key) {
+        payload[key] = val;
+      });
+      fetch(endpoint, {
+        method: "POST",
+        headers: {
+          "Content-Type": "application/json",
+          Accept: "application/json",
+        },
+        body: JSON.stringify(payload),
+      })
+        .then(function (res) {
+          if (!res.ok) throw new Error("Request failed");
+          return res.json();
+        })
+        .then(function () {
+          form.reset();
+          if (status) {
+            status.className = "form-status is-success";
+            status.textContent = "Message sent. Thanks for reaching out!";
+          }
+        })
+        .catch(function () {
+          if (status) {
+            status.className = "form-status is-error";
+            status.textContent =
+              "Could not send right now. Please try again in a moment.";
+          }
+        })
+        .finally(function () {
+          if (btn) btn.disabled = false;
+        });
+    });
+  }
+
   function initYear() {
     var y = $("[data-year]");
     if (y) y.textContent = new Date().getFullYear();
@@ -291,6 +344,7 @@
     initGallery();
     initReveal();
     initLightbox();
+    initContactForm();
     initYear();
   }
 

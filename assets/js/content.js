@@ -8,12 +8,8 @@ window.PORTFOLIO = {
     headline: "Frontend UI Engineering Lead | Senior Flutter Developer",
     location: "Kakinada, Andhra Pradesh, India",
     relocation: "Open to relocation",
-    email: "dev.ramkumarkoppula@gmail.com",
-    phone: "+91 9490167800",
-    phoneHref: "tel:+919490167800",
     linkedin: "https://linkedin.com/in/rameolic",
     portfolio: "https://rameolic.github.io/portfolio/",
-    github: "https://github.com/rameolic",
     resumeLocal: "./assets/pdf/resume.pdf",
     resumeFallback:
       "https://drive.google.com/file/d/1-He0u-U2OzViAtpq0_muwoRdpvkxphUb/view?usp=drive_link",

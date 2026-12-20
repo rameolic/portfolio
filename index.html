@@ -41,8 +41,6 @@
     "jobTitle": "Frontend UI Engineering Lead | Senior Flutter Developer",
     "url": "https://rameolic.github.io/portfolio/",
     "image": "https://rameolic.github.io/portfolio/assets/img/og-image.jpg",
-    "email": "mailto:dev.ramkumarkoppula@gmail.com",
-    "telephone": "+91-9490167800",
     "address": {
       "@type": "PostalAddress",
       "addressLocality": "Kakinada",
@@ -50,8 +48,7 @@
       "addressCountry": "IN"
     },
     "sameAs": [
-      "https://linkedin.com/in/rameolic",
-      "https://github.com/rameolic"
+      "https://linkedin.com/in/rameolic"
     ]
   }
   </script>
@@ -564,38 +561,35 @@
       <div class="container">
         <div class="section-head reveal">
           <p class="label"><span>09</span>Contact</p>
-          <h2 id="contact-title">Let’s talk about frontend engineering work</h2>
+          <h2 id="contact-title">Got work for me?</h2>
+          <p>Send a note about a role, project, or collaboration and I’ll get back to you.</p>
         </div>
-        <div class="contact-grid" data-stagger>
-          <div class="contact-card">
-            <h3>Email</h3>
-            <a href="mailto:dev.ramkumarkoppula@gmail.com">dev.ramkumarkoppula@gmail.com</a>
+        <form class="contact-form reveal" data-contact-form action="https://formsubmit.co/dev.ramkumarkoppula@gmail.com" method="POST">
+          <input type="hidden" name="_subject" value="Portfolio inquiry — Ramkumar Koppula" />
+          <input type="hidden" name="_template" value="table" />
+          <div class="form-honey" aria-hidden="true">
+            <label for="contact-honey">Leave this field empty</label>
+            <input type="text" id="contact-honey" name="_honey" tabindex="-1" autocomplete="off" />
           </div>
-          <div class="contact-card">
-            <h3>Phone</h3>
-            <a href="tel:+919490167800">+91 9490167800</a>
+          <div class="form-row">
+            <div class="form-field">
+              <label for="contact-name">Name</label>
+              <input type="text" id="contact-name" name="name" required autocomplete="name" placeholder="Your name" />
+            </div>
+            <div class="form-field">
+              <label for="contact-email">Email</label>
+              <input type="email" id="contact-email" name="email" required autocomplete="email" placeholder="you@company.com" />
+            </div>
           </div>
-          <div class="contact-card">
-            <h3>LinkedIn</h3>
-            <a href="https://linkedin.com/in/rameolic" target="_blank" rel="noopener noreferrer">linkedin.com/in/rameolic</a>
+          <div class="form-field">
+            <label for="contact-message">Message</label>
+            <textarea id="contact-message" name="message" rows="5" required placeholder="Tell me about the role, project, or timeline..."></textarea>
           </div>
-          <div class="contact-card">
-            <h3>GitHub</h3>
-            <a href="https://github.com/rameolic" target="_blank" rel="noopener noreferrer">github.com/rameolic</a>
+          <div class="form-actions">
+            <button type="submit" class="btn btn-primary" data-contact-submit>Send message</button>
+            <p class="form-status" data-contact-status role="status" aria-live="polite"></p>
           </div>
-          <div class="contact-card">
-            <h3>Location</h3>
-            <p>Kakinada, Andhra Pradesh, India · Open to relocation</p>
-          </div>
-          <div class="contact-card">
-            <h3>Resume</h3>
-            <a data-resume-link href="https://drive.google.com/file/d/1-He0u-U2OzViAtpq0_muwoRdpvkxphUb/view?usp=drive_link" target="_blank" rel="noopener noreferrer">Download resume</a>
-          </div>
-          <div class="contact-card">
-            <h3>Portfolio</h3>
-            <a href="https://rameolic.github.io/portfolio/">rameolic.github.io/portfolio</a>
-          </div>
-        </div>
+        </form>
       </div>
     </section>
   </main>
@@ -604,7 +598,6 @@
     <div class="container">
       <p>© <span data-year>2026</span> Ramkumar Koppula · Frontend UI Engineering Lead | Senior Flutter Developer</p>
       <p>Building Scalable Digital Experiences Across Platforms.</p>
-      <p><a href="https://github.com/rameolic/portfolio" target="_blank" rel="noopener noreferrer">Source on GitHub</a></p>
     </div>
   </footer>
 

@@ -49,13 +49,16 @@ window.PORTFOLIO = {
       responsibilities: [
         "Frontend architecture and technical decision-making across mobile, desktop, and web",
         "Flutter mobile and desktop development; production web UI with HTML, CSS, and JavaScript",
-        "Leading two Flutter developers: task allocation, mentoring, code reviews, and merge approvals",
+        "Leading a team of two Flutter developers: task allocation, feature allocation, technical guidance, and code reviews",
+        "Mentoring developers through architecture discussions, code walkthroughs, debugging sessions, and design reviews",
+        "Approving merges and enabling developers to deliver modules independently under technical oversight",
         "BLoC architecture standardization and reusable UI component patterns",
         "Figma-to-Flutter implementation and UI quality consistency",
-        "REST API and WebSocket integrations; Firebase Authentication, Firestore, and FCM",
+        "REST API, WebSocket, and ERPNext API integrations; Firebase Authentication, Firestore, and FCM",
         "Git branching strategies and GitLab CI/CD for Android and iOS",
-        "Android and iOS production releases; stakeholder and backend collaboration",
-        "AI-assisted engineering workflows using Cursor and ChatGPT as productivity tools",
+        "Managed Android and iOS releases to Google Play Store and Apple App Store, including release preparation and troubleshooting",
+        "Collaboration with backend developers, QA teams, and stakeholders on requirements, API integrations, and feature delivery",
+        "AI-assisted workflows with Cursor and ChatGPT for UI implementation, refactoring, debugging, code reviews, documentation, and test generation",
       ],
       technologies: [
         "Flutter",
@@ -76,12 +79,15 @@ window.PORTFOLIO = {
       period: "December 2020 – August 2021",
       role: "Application Developer (Flutter)",
       progression:
-        "Built two Flutter applications from scratch and gained production experience with device APIs, REST integration, and cross-platform delivery.",
+        "Built Rhapsody Merchandising and Halo CRM from scratch using Flutter and Dart, taking ownership of mobile UI implementation and feature development.",
       responsibilities: [
-        "Developed Rhapsody Merchandising and Halo CRM from scratch",
-        "Cross-platform UI development for Android and iOS",
-        "REST API and device API integration (camera, geolocation, file system)",
-        "Debugging, deployment, application maintenance, and junior developer guidance",
+        "Built responsive cross-platform interfaces from client wireframes for Android and iOS",
+        "Integrated REST APIs to support business workflows",
+        "Developed merchandising workflows for store visits, field reporting, campaign tracking, and data capture, with backend synchronization",
+        "Integrated camera, geolocation, and file system access for field data collection",
+        "Developed CRM functionality for lead tracking, delivery scheduling, and rider-related workflows",
+        "Contributed to application architecture, debugging, testing, deployment, and maintenance",
+        "Provided technical guidance to junior developers",
       ],
       technologies: ["Flutter", "Dart", "REST APIs", "Device APIs"],
     },
@@ -209,6 +215,7 @@ window.PORTFOLIO = {
       ],
       features: [
         "Store visit workflows",
+        "Campaign tracking",
         "Field reporting",
         "Store-level data capture",
         "Camera integration",
@@ -349,7 +356,7 @@ window.PORTFOLIO = {
     {
       group: "Architecture",
       level: "core",
-      items: ["BLoC", "Cubit", "Clean Architecture", "MVVM", "Reusable Components"],
+      items: ["BLoC", "Cubit", "Clean Architecture", "MVVM", "Modular Architecture", "Component-Based UI Development", "Reusable Components"],
     },
     {
       group: "Cloud and Real-Time",
@@ -358,6 +365,7 @@ window.PORTFOLIO = {
         "Firebase Authentication",
         "Cloud Firestore",
         "Firebase Cloud Messaging",
+        "ERPNext API Integration",
         "REST APIs",
         "WebSockets",
         "Google Maps",
@@ -371,7 +379,12 @@ window.PORTFOLIO = {
     {
       group: "DevOps and Release Engineering",
       level: "core",
-      items: ["Git", "GitLab", "GitHub", "GitLab CI/CD", "Flutter Flavors", "Release Management"],
+      items: ["Git", "GitLab", "GitHub", "GitLab CI/CD", "Flutter Flavors", "Release Management", "Git Branching Strategies"],
+    },
+    {
+      group: "Tools, Design and Documentation",
+      level: "core",
+      items: ["Android Studio", "Xcode", "VS Code", "Figma", "Figma-to-Flutter", "Technical Documentation"],
     },
     {
       group: "Web Frontend",
